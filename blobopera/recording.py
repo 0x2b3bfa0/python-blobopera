@@ -235,7 +235,6 @@ class Part(proto.Message):
         language: Type[Language] = GenericLanguage,
         tempo: float = 1.0,
         fill: Phoneme = Phoneme.SILENCE,
-        score: Optional[music21.stream.Score] = None,
     ):
         """Create a Blob Opera part from a music21 part.
 
@@ -244,8 +243,6 @@ class Part(proto.Message):
             language: The absolute start offset of the note, in seconds.
             tempo: The tempo correction factor; 0.5 makes it twice as slow.
             fill: The phoneme to use if none of the notes has lyrics.
-            score: The score containing the part, whose tempo marks are used
-                to time the notes; defaults to the part itself.
 
         Returns:
             An instance of this class containing the basic information required
@@ -257,9 +254,9 @@ class Part(proto.Message):
             if isinstance(event, music21.note.GeneralNote)
         )
 
-        # Note timings in seconds, following the tempo marks of the score.
-        timeline = (part if score is None else score).flatten()
-        seconds = {entry["element"]: entry for entry in timeline.secondsMap}
+        # Time the notes in seconds, following the tempo marks of the score.
+        score = part.sites.getObjByClass(music21.stream.Score) or part
+        seconds = {e["element"]: e for e in score.flatten().secondsMap}
 
         result = self()
         language: Language = language(part)
@@ -477,7 +474,6 @@ class Recording(proto.Message):
                     language,
                     tempo,
                     fill,
-                    score,
                 )
                 recording.parts.append(part)
         except IndexError:
