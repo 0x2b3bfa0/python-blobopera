@@ -310,7 +310,10 @@ class Part(proto.Message):
                 # a single start vowel optionally followed by all the
                 # immediately subsequent consonants ("amare" -> "am" "ar" "e").
                 syllables = list(split_before(phonemes, Phoneme.is_vowel))
-                fill = syllables[-1][0]  # Last vowel.
+                for syllable in syllables:
+                    for phoneme in syllable:
+                        if phoneme.is_vowel():
+                            fill = phoneme  # FIXME: optimize performance.
             else:
                 syllables = [[fill]]
 
