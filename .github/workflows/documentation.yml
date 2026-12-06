@@ -15,8 +15,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v7
-      with:
-        fetch-depth: 0
     - uses: astral-sh/setup-uv@v10.4.2
     - run: uv run --locked sphinx-apidoc -feo documentation/module . tests
     - run: uv run --locked sphinx-build -Wb html -c documentation -d documentation/module/_build/doctrees documentation/module/ documentation/module/_build/html/
@@ -24,5 +22,5 @@ jobs:
     - uses: actions/upload-pages-artifact@v5
       with:
         path: ./documentation/module/_build/html
-    - id: deployment
-      uses: actions/deploy-pages@v5
+    - uses: actions/deploy-pages@v5
+      id: deployment
