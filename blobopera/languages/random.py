@@ -61,8 +61,6 @@ class RandomLanguage(Language):
             raise ValueError("random language doesn't accept lyrics")
 
         # Seed the pseudorandom generator with the absolute note start time.
-        # Offsets can be fractions, which Python 3.11+ doesn't accept as
-        # seeds; hashing them explicitly keeps the historical sequence.
         self.random.seed(hash(current.offset))
 
         # Return a random vowel and a random consonant.
