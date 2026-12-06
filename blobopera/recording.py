@@ -507,8 +507,8 @@ class Recording(proto.Message):
                 rest.duration.quarterLength = maximum - part.highestTime
                 part.append(rest)
 
-        metadata = music21.metadata.Metadata(composer=composer, title=title)
-        score = music21.stream.Score()
-        for element in [metadata] + parts:
-            score.insert(0, element)
+        score = music21.stream.Score(parts)
+        score.metadata = music21.metadata.Metadata(
+            composer=composer, title=title
+        )
         return score
