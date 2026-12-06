@@ -1,5 +1,5 @@
 from fractions import Fraction
-from typing import List, Optional, Sequence, Tuple, Type
+from typing import List, Optional, Tuple, Type
 
 import music21
 import proto
@@ -54,7 +54,7 @@ class Syllable(proto.Message):
 
     @classmethod
     def from_phonemes(
-        self, phonemes: Sequence[Phoneme] = (), duration: float = 0.1
+        self, phonemes: Optional[List[Phoneme]] = None, duration: float = 0.1
     ):
         """Create a syllable with a list of phonemes.
 
@@ -71,7 +71,8 @@ class Syllable(proto.Message):
             ValueError: If the first phoneme is a consonant.
         """
 
-        phonemes = list(phonemes) or [Phoneme.SILENCE]
+        if not phonemes:
+            phonemes = [Phoneme.SILENCE]
         if len(phonemes) == 1:
             phonemes.append(phonemes[0])
 
@@ -140,7 +141,7 @@ class Note(proto.Message):
         self,
         note: music21.note.GeneralNote,
         time: float,
-        phonemes: Sequence[Phoneme],
+        phonemes: List[Phoneme],
         fallback_pitch: Optional[music21.pitch.Pitch] = None,
     ):
         """Create a Blob Opera note from a music21 note or rest.
