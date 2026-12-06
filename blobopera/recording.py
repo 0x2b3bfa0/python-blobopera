@@ -186,7 +186,8 @@ class Note(proto.Message):
         """Extract the equivalent music21 note for this Blob Opera note.
 
         Returns:
-            A music21 note, without lyrics.
+            A music21 note with an extra ad-hoc attribute holding all the
+            phonemes so they can be processed later and converted to strings.
         """
         if Syllable.to_phonemes(self.syllable)[0].is_silence():
             note = music21.note.Rest()
@@ -201,6 +202,8 @@ class Note(proto.Message):
         # results for durations below the two hundred fifty-sixth note. This
         # duration is small enough to be considered acceptable, but...
         note.offset = Fraction(self.time).limit_denominator(100)
+
+        note.phonemes = Syllable.to_phonemes(self.syllable)  # ty: ignore
         return note
 
 
@@ -348,35 +351,37 @@ class Part(proto.Message):
             A music21 part with all the notes in this Blob Opera part, along
             with the raw phonemes as lyrics, in uppercase.
         """
-        # Convert each Blob Opera note to a music21 note, keeping its phonemes
-        # aside to turn them into lyrics later.
+        # Convert each Blob Opera note to a music21 note.
         notes = [note.to_note() for note in self.notes]
-        phonemes = [Syllable.to_phonemes(note.syllable) for note in self.notes]
 
         # Prepend the start phonemes to the first note.
         if notes:
             # FIXME: https://github.com/googleapis/proto-plus-python/issues/179
             start = [Phoneme(timed.phoneme) for timed in self.start]
-            phonemes[0][:0] = start  # Extend from the beginning.
+            notes[0].phonemes[:0] = start  # Extend from the beginning.
 
         # Migrate consonants from previous rests to the actual notes.
-        for current, sounds in enumerate(phonemes):
+        for current, note in enumerate(notes):
             # Determine whether the current "note" is a rest.
-            if sounds and sounds[0].is_silence():
+            if note.phonemes and note.phonemes[0].is_silence():
                 # Find the next "real" note to transfer the consonants.
                 for real in range(current, len(notes)):
-                    if (lyric := phonemes[real]) and lyric[0].is_vowel():
+                    if (lyric := notes[real].phonemes) and lyric[0].is_vowel():
                         # Prepend the consonants to the found note.
-                        new = filter(Phoneme.is_consonant, sounds)
-                        phonemes[real][:0] = list(new)
+                        new = filter(Phoneme.is_consonant, note.phonemes)
+                        notes[real].phonemes[:0] = list(new)
                         break
                 # Clear the phonemes from the rest.
-                phonemes[current] = []
+                notes[current].phonemes = []
 
-        # Convert all the phonemes in each note to textual lyrics.
-        for note, sounds in zip(notes, phonemes):
+        # Convert all the phonemes in each note to textual lyrics. The
+        # ``phonemes`` attribute is not part of the music21.note.GeneralNote
+        # class; we create it on the fly from ``Note.to_note()`` instead.
+        for note in notes:
             lyric = (
-                phoneme.name for phoneme in sounds if not phoneme.is_silence()
+                phoneme.name
+                for phoneme in note.phonemes
+                if not phoneme.is_silence()
             )
             note.lyric = "".join(lyric) or None
 
