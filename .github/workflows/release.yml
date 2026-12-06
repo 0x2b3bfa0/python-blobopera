@@ -14,4 +14,4 @@ jobs:
     - uses: actions/checkout@v7
     - uses: astral-sh/setup-uv@v10.4.2
     - run: uv build
-    - run: uv publish ${{ github.event_name != 'release' && '--dry-run --trusted-publishing never' || '' }}
+    - run: uv publish ${{ github.event_name != 'release' && '--dry-run' || '' }}
