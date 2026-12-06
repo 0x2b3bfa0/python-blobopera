@@ -290,17 +290,19 @@ class Part(proto.Message):
                     start.append(phoneme)
                     phonemes.pop(0)
 
+            # Syllable is only being used for the conversion to timed phonemes.
+            timed = Syllable.from_phonemes([Phoneme.SILENCE] + start).suffix
+
+            # A lone silence would be repeated as the suffix; skip it.
+            if not start:
+                timed = []
+
             # If there is a previous note, append the consonants to it. Else,
             # append them to the "start suffix", id est, the part beginning.
-            if start:
-                # Syllable is only being used to time the consonants.
-                timed = Syllable.from_phonemes(
-                    [Phoneme.SILENCE] + start
-                ).suffix
-                if result.notes:
-                    result.notes[-1].syllable.suffix.extend(timed)
-                else:
-                    result.start.extend(timed)
+            if result.notes:
+                result.notes[-1].syllable.suffix.extend(timed)
+            else:
+                result.start.extend(timed)
 
             # Prepare the syllables for conversion.
             if isinstance(current, music21.note.Rest):
