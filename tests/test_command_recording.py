@@ -1,4 +1,5 @@
 import filecmp
+import re
 
 from .fixture_data_directory import data_directory  # noqa: F401
 from .fixture_invoke_command import invoke_command  # noqa: F401
@@ -38,34 +39,40 @@ def test_upload_download(data_directory, invoke_command, mocked_backend):  # noq
         assert filecmp.cmp(output, input, shallow=False)
 
 
+def normalize(musicxml: str) -> str:
+    """Remove the random part identifiers and the date from MusicXML."""
+    musicxml = re.sub(r"P[0-9a-f]{32}", "P", musicxml)
+    return re.sub(r"<encoding-date>.*</encoding-date>", "", musicxml)
+
+
 def test_export(data_directory, invoke_command):  # noqa: F811
     """Test if the export mechanism works correctly."""
     for format in "raw", "binary", "json":
         input = data_directory / f"recording.{format}"
         output = data_directory / f"recording.{format}.musicxml"
-        data_directory / "recording.musicxml"
+        sample = data_directory / "recording.musicxml"
         result = invoke_command("recording", "export", input, output)
         assert result.exit_code == 0
         assert not result.exception
         assert not result.output
-        # FIXME: can't compare because of non-deterministic identifiers
         assert output.exists()
+        assert normalize(output.read_text()) == normalize(sample.read_text())
 
 
 def test_import(data_directory, invoke_command):  # noqa: F811
     """Test if the import mechanism works correctly."""
-    for format in "raw", "binary", "json":
+    for format in "binary", "json":
         input = data_directory / "recording.musicxml"
         output = data_directory / f"recording.output.{format}"
-        data_directory / "recording.binary"
+        sample = data_directory / f"recording.musicxml.{format}"
         result = invoke_command(
-            "recording", "import", "--format=binary", input, output
+            "recording", "import", f"--format={format}", input, output
         )
         assert result.exit_code == 0
         assert not result.exception
         assert not result.output
-        # FIXME: can't compare because of lossy conversion
         assert output.exists()
+        assert filecmp.cmp(output, sample, shallow=False)
 
 
 def test_convert(data_directory, invoke_command):  # noqa: F811

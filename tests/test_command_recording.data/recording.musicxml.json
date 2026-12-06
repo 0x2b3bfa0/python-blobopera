@@ -1,0 +1,4094 @@
+{
+  "theme": 0,
+  "parts": [
+    {
+      "notes": [
+        {
+          "timeSeconds": 0.0,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 0.6666667,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 2.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 5,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 2.6666667,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 3.3333333,
+          "midiPitch": 71.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 7,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 4.0,
+          "midiPitch": 71.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 4.6666665,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 5,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 6.0,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 6.6666665,
+          "midiPitch": 71.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 13,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 7.3333335,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 8.0,
+          "midiPitch": 74.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 8.666667,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 10.0,
+          "midiPitch": 71.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 7,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 10.666667,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 11.333333,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 12.0,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 0,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 12.666667,
+          "midiPitch": 68.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 12,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 13.333333,
+          "midiPitch": 66.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 14.0,
+          "midiPitch": 68.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 5,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 14.666667,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 15.333333,
+          "midiPitch": 71.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 8,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 16.0,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 16.666666,
+          "midiPitch": 68.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 18.0,
+          "midiPitch": 66.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 12,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 19.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 19.333334,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 20.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 22.0,
+          "midiPitch": 76.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 23.333334,
+          "midiPitch": 74.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 24.0,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 19,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 24.666666,
+          "midiPitch": 74.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 26.0,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 19,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 27.333334,
+          "midiPitch": 71.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 28.0,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 28.666666,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 29.333334,
+          "midiPitch": 71.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 30.0,
+          "midiPitch": 68.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 9,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 31.0,
+          "midiPitch": 66.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 14,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 31.333334,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 32.0,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 32.666668,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 19,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 33.333332,
+          "midiPitch": 68.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 34.0,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 8,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 34.666668,
+          "midiPitch": 71.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 16,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 35.333332,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 36.0,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 1,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 37.333332,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 9,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 38.0,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 38.666668,
+          "midiPitch": 71.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 39.333332,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 40.0,
+          "midiPitch": 74.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 40.666668,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 42.0,
+          "midiPitch": 71.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 42.666668,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 43.333332,
+          "midiPitch": 74.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 44.0,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 44.666668,
+          "midiPitch": 71.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 45.333332,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 46.0,
+          "midiPitch": 68.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 13,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 47.333332,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 48.0,
+          "midiPitch": 74.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 48.666668,
+          "midiPitch": 73.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 50.0,
+          "midiPitch": 71.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 51.0,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 51.333332,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 14,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 52.0,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        }
+      ],
+      "startSuffix": [
+        {
+          "name": 20,
+          "duration": 0.05
+        }
+      ]
+    },
+    {
+      "notes": [
+        {
+          "timeSeconds": 0.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 0.6666667,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 2.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 5,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 2.6666667,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 3.3333333,
+          "midiPitch": 66.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 7,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 4.0,
+          "midiPitch": 66.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 4.6666665,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 5,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 6.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 6.6666665,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 13,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 7.3333335,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 8.0,
+          "midiPitch": 66.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 8.666667,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 10.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 7,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 10.666667,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 11.333333,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 12.0,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 0,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 12.666667,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 12,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 13.333333,
+          "midiPitch": 63.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 14.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 5,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 14.666667,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 15.333333,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 8,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 16.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 16.666666,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 18.0,
+          "midiPitch": 63.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 12,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 19.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 19.333334,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 20.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 22.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 23.333334,
+          "midiPitch": 66.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 24.0,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 19,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 24.666666,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 26.0,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 19,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 27.333334,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 28.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 28.666666,
+          "midiPitch": 66.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 29.333334,
+          "midiPitch": 66.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 30.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 9,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 31.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 14,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 31.333334,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 32.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 32.666668,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 19,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 33.333332,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 34.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 8,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 34.666668,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 16,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 35.333332,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 36.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 1,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 37.333332,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 9,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 38.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 38.666668,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 39.333332,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 40.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 40.666668,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 42.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 42.666668,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 43.333332,
+          "midiPitch": 68.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 44.0,
+          "midiPitch": 69.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 44.666668,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 45.333332,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 46.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 13,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 47.333332,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 48.0,
+          "midiPitch": 66.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 48.666668,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 50.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 51.0,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 51.333332,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 14,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 52.0,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        }
+      ],
+      "startSuffix": [
+        {
+          "name": 20,
+          "duration": 0.05
+        }
+      ]
+    },
+    {
+      "notes": [
+        {
+          "timeSeconds": 0.0,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 0.6666667,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 2.0,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 5,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 2.6666667,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 3.3333333,
+          "midiPitch": 62.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 7,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 4.0,
+          "midiPitch": 62.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 4.6666665,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 5,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 6.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 6.6666665,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 13,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 7.3333335,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 8.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 8.666667,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 10.0,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 7,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 10.666667,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 11.333333,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 12.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 0,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 12.666667,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 12,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 13.333333,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 14.0,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 5,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 14.666667,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 15.333333,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 8,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 16.0,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 16.666666,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 18.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 12,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 19.0,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 19.333334,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 20.0,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 22.0,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 23.333334,
+          "midiPitch": 62.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 24.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 19,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 24.666666,
+          "midiPitch": 62.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 26.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 19,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 27.333334,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 28.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 28.666666,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 29.333334,
+          "midiPitch": 62.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 30.0,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 9,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 31.0,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 14,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 31.333334,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 32.0,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 32.666668,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 19,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 33.333332,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 34.0,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 8,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 34.666668,
+          "midiPitch": 62.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 16,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 35.333332,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 36.0,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 1,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 37.333332,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 9,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 38.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 38.666668,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 39.333332,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 40.0,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 40.666668,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 42.0,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 42.666668,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 43.333332,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 44.0,
+          "midiPitch": 64.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 44.666668,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 45.333332,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 46.0,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 13,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 47.333332,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 48.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 48.666668,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 50.0,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 51.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 51.333332,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 14,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 52.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        }
+      ],
+      "startSuffix": [
+        {
+          "name": 20,
+          "duration": 0.05
+        }
+      ]
+    },
+    {
+      "notes": [
+        {
+          "timeSeconds": 0.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 0.6666667,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 2.0,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 5,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 2.6666667,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 3.3333333,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 7,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 4.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 4.6666665,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 5,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 6.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 6.6666665,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 13,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 7.3333335,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 8.0,
+          "midiPitch": 50.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 8.666667,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 21,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 10.0,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 7,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 10.666667,
+          "midiPitch": 54.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 11.333333,
+          "midiPitch": 54.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 12.0,
+          "midiPitch": 54.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 0,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 12.666667,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 12,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 13.333333,
+          "midiPitch": 47.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 14.0,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 5,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 14.666667,
+          "midiPitch": 49.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 15.333333,
+          "midiPitch": 44.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 8,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 16.0,
+          "midiPitch": 45.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 16.666666,
+          "midiPitch": 47.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 15,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 18.0,
+          "midiPitch": 47.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 12,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 19.0,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 19.333334,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 17,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 20.0,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 22.0,
+          "midiPitch": 61.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 23.333334,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 24.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 19,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 24.666666,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 26.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 19,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 27.333334,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 28.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 28.666666,
+          "midiPitch": 54.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 29.333334,
+          "midiPitch": 50.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 30.0,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 9,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 31.0,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 14,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 31.333334,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 32.0,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 36.0,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 40.0,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 42.666668,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 43.333332,
+          "midiPitch": 59.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 44.0,
+          "midiPitch": 57.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 44.666668,
+          "midiPitch": 56.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 20,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 45.333332,
+          "midiPitch": 54.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 46.0,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 1,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 13,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 47.333332,
+          "midiPitch": 49.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 18,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 48.0,
+          "midiPitch": 50.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 11,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 10,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 48.666668,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 2,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 50.0,
+          "midiPitch": 52.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 22,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 51.0,
+          "midiPitch": 45.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 0,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 6,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 51.333332,
+          "midiPitch": 45.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 14,
+                "duration": 0.05
+              }
+            ]
+          }
+        },
+        {
+          "timeSeconds": 52.0,
+          "midiPitch": 45.0,
+          "librettoChunk": {
+            "vowel": {
+              "name": 3,
+              "duration": 0.1
+            },
+            "suffix": [
+              {
+                "name": 3,
+                "duration": 0.05
+              }
+            ]
+          }
+        }
+      ],
+      "startSuffix": [
+        {
+          "name": 20,
+          "duration": 0.05
+        }
+      ]
+    }
+  ],
+  "location": 0
+}

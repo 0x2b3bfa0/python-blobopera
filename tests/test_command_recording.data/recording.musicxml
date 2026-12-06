@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE score-partwise  PUBLIC "-//Recordare//DTD MusicXML 3.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
-<score-partwise version="3.0">
+<!DOCTYPE score-partwise  PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <work>
+    <work-title />
+  </work>
   <movement-title />
   <identification>
     <creator type="composer" />
     <encoding>
-      <encoding-date>2021-01-03</encoding-date>
-      <software>music21 v.6.3.0</software>
+      <encoding-date>2026-12-07</encoding-date>
+      <software>music21 v.10.5.2</software>
+      <supports element="beam" type="yes" />
+      <supports element="stem" type="yes" />
+      <supports element="accidental" type="yes" />
     </encoding>
   </identification>
   <defaults>
@@ -16,23 +22,23 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pc3818e9bad74319545dd69356d51b06a">
-      <part-name />
+    <score-part id="P682ed4e5ef89b82e8d225c6de9ff1707">
+      <part-name>Soprano</part-name>
     </score-part>
-    <score-part id="P58410fb102b7c93a5585aaf3f429b786">
-      <part-name />
+    <score-part id="Pf7c065383a16cc5551d1142dfbe66fd5">
+      <part-name>Alto</part-name>
     </score-part>
-    <score-part id="Pbfaab224b1e88fb0545db3e49f3e70e6">
-      <part-name />
+    <score-part id="Pb5b1a2574ded54f153c378910f53e2ff">
+      <part-name>Tenor</part-name>
     </score-part>
-    <score-part id="Pe19c3ad413f56aace1e36a6bd897e5c3">
-      <part-name />
+    <score-part id="Pc980e7a014cbb01bdee3b22a563a3a03">
+      <part-name>Bass</part-name>
     </score-part>
   </part-list>
   <!--=========================== Part 1 ===========================-->
-  <part id="Pc3818e9bad74319545dd69356d51b06a">
+  <part id="P682ed4e5ef89b82e8d225c6de9ff1707">
     <!--========================= Measure 1 ==========================-->
-    <measure number="1">
+    <measure implicit="no" number="1">
       <attributes>
         <divisions>10080</divisions>
         <time>
@@ -172,7 +178,7 @@
       </note>
     </measure>
     <!--========================= Measure 2 ==========================-->
-    <measure number="2">
+    <measure implicit="no" number="2">
       <note>
         <pitch>
           <step>B</step>
@@ -292,7 +298,7 @@
       </note>
     </measure>
     <!--========================= Measure 3 ==========================-->
-    <measure number="3">
+    <measure implicit="no" number="3">
       <note>
         <pitch>
           <step>D</step>
@@ -414,7 +420,7 @@
       </note>
     </measure>
     <!--========================= Measure 4 ==========================-->
-    <measure number="4">
+    <measure implicit="no" number="4">
       <note>
         <pitch>
           <step>A</step>
@@ -553,7 +559,7 @@
       </note>
     </measure>
     <!--========================= Measure 5 ==========================-->
-    <measure number="5">
+    <measure implicit="no" number="5">
       <note>
         <pitch>
           <step>C</step>
@@ -674,7 +680,7 @@
       </note>
     </measure>
     <!--========================= Measure 6 ==========================-->
-    <measure number="6">
+    <measure implicit="no" number="6">
       <note>
         <pitch>
           <step>E</step>
@@ -738,7 +744,7 @@
       </note>
     </measure>
     <!--========================= Measure 7 ==========================-->
-    <measure number="7">
+    <measure implicit="no" number="7">
       <note>
         <pitch>
           <step>C</step>
@@ -843,7 +849,7 @@
       </note>
     </measure>
     <!--========================= Measure 8 ==========================-->
-    <measure number="8">
+    <measure implicit="no" number="8">
       <note>
         <pitch>
           <step>C</step>
@@ -979,7 +985,7 @@
       </note>
     </measure>
     <!--========================= Measure 9 ==========================-->
-    <measure number="9">
+    <measure implicit="no" number="9">
       <note>
         <pitch>
           <step>A</step>
@@ -1118,7 +1124,7 @@
       </note>
     </measure>
     <!--========================= Measure 10 =========================-->
-    <measure number="10">
+    <measure implicit="no" number="10">
       <note>
         <pitch>
           <step>A</step>
@@ -1224,7 +1230,7 @@
       </note>
     </measure>
     <!--========================= Measure 11 =========================-->
-    <measure number="11">
+    <measure implicit="no" number="11">
       <note>
         <pitch>
           <step>D</step>
@@ -1346,7 +1352,7 @@
       </note>
     </measure>
     <!--========================= Measure 12 =========================-->
-    <measure number="12">
+    <measure implicit="no" number="12">
       <note>
         <pitch>
           <step>C</step>
@@ -1468,7 +1474,7 @@
       </note>
     </measure>
     <!--========================= Measure 13 =========================-->
-    <measure number="13">
+    <measure implicit="no" number="13">
       <note>
         <pitch>
           <step>D</step>
@@ -1585,7 +1591,7 @@
       </note>
     </measure>
     <!--========================= Measure 14 =========================-->
-    <measure number="14">
+    <measure implicit="no" number="14">
       <note>
         <pitch>
           <step>A</step>
@@ -1620,9 +1626,9 @@
     </measure>
   </part>
   <!--=========================== Part 2 ===========================-->
-  <part id="P58410fb102b7c93a5585aaf3f429b786">
+  <part id="Pf7c065383a16cc5551d1142dfbe66fd5">
     <!--========================= Measure 1 ==========================-->
-    <measure number="1">
+    <measure implicit="no" number="1">
       <attributes>
         <divisions>10080</divisions>
         <time>
@@ -1764,7 +1770,7 @@
       </note>
     </measure>
     <!--========================= Measure 2 ==========================-->
-    <measure number="2">
+    <measure implicit="no" number="2">
       <note>
         <pitch>
           <step>F</step>
@@ -1881,7 +1887,7 @@
       </note>
     </measure>
     <!--========================= Measure 3 ==========================-->
-    <measure number="3">
+    <measure implicit="no" number="3">
       <note>
         <pitch>
           <step>F</step>
@@ -2006,7 +2012,7 @@
       </note>
     </measure>
     <!--========================= Measure 4 ==========================-->
-    <measure number="4">
+    <measure implicit="no" number="4">
       <note>
         <pitch>
           <step>C</step>
@@ -2144,7 +2150,7 @@
       </note>
     </measure>
     <!--========================= Measure 5 ==========================-->
-    <measure number="5">
+    <measure implicit="no" number="5">
       <note>
         <pitch>
           <step>E</step>
@@ -2263,7 +2269,7 @@
       </note>
     </measure>
     <!--========================= Measure 6 ==========================-->
-    <measure number="6">
+    <measure implicit="no" number="6">
       <note>
         <pitch>
           <step>E</step>
@@ -2329,7 +2335,7 @@
       </note>
     </measure>
     <!--========================= Measure 7 ==========================-->
-    <measure number="7">
+    <measure implicit="no" number="7">
       <note>
         <pitch>
           <step>A</step>
@@ -2430,7 +2436,7 @@
       </note>
     </measure>
     <!--========================= Measure 8 ==========================-->
-    <measure number="8">
+    <measure implicit="no" number="8">
       <note>
         <pitch>
           <step>E</step>
@@ -2563,7 +2569,7 @@
       </note>
     </measure>
     <!--========================= Measure 9 ==========================-->
-    <measure number="9">
+    <measure implicit="no" number="9">
       <note>
         <pitch>
           <step>E</step>
@@ -2700,7 +2706,7 @@
       </note>
     </measure>
     <!--========================= Measure 10 =========================-->
-    <measure number="10">
+    <measure implicit="no" number="10">
       <note>
         <pitch>
           <step>E</step>
@@ -2801,7 +2807,7 @@
       </note>
     </measure>
     <!--========================= Measure 11 =========================-->
-    <measure number="11">
+    <measure implicit="no" number="11">
       <note>
         <pitch>
           <step>E</step>
@@ -2921,7 +2927,7 @@
       </note>
     </measure>
     <!--========================= Measure 12 =========================-->
-    <measure number="12">
+    <measure implicit="no" number="12">
       <note>
         <pitch>
           <step>A</step>
@@ -3039,7 +3045,7 @@
       </note>
     </measure>
     <!--========================= Measure 13 =========================-->
-    <measure number="13">
+    <measure implicit="no" number="13">
       <note>
         <pitch>
           <step>F</step>
@@ -3159,7 +3165,7 @@
       </note>
     </measure>
     <!--========================= Measure 14 =========================-->
-    <measure number="14">
+    <measure implicit="no" number="14">
       <note>
         <pitch>
           <step>C</step>
@@ -3195,9 +3201,9 @@
     </measure>
   </part>
   <!--=========================== Part 3 ===========================-->
-  <part id="Pbfaab224b1e88fb0545db3e49f3e70e6">
+  <part id="Pb5b1a2574ded54f153c378910f53e2ff">
     <!--========================= Measure 1 ==========================-->
-    <measure number="1">
+    <measure implicit="no" number="1">
       <attributes>
         <divisions>10080</divisions>
         <time>
@@ -3342,7 +3348,7 @@
       </note>
     </measure>
     <!--========================= Measure 2 ==========================-->
-    <measure number="2">
+    <measure implicit="no" number="2">
       <note>
         <pitch>
           <step>D</step>
@@ -3458,7 +3464,7 @@
       </note>
     </measure>
     <!--========================= Measure 3 ==========================-->
-    <measure number="3">
+    <measure implicit="no" number="3">
       <note>
         <pitch>
           <step>A</step>
@@ -3580,7 +3586,7 @@
       </note>
     </measure>
     <!--========================= Measure 4 ==========================-->
-    <measure number="4">
+    <measure implicit="no" number="4">
       <note>
         <pitch>
           <step>A</step>
@@ -3715,7 +3721,7 @@
       </note>
     </measure>
     <!--========================= Measure 5 ==========================-->
-    <measure number="5">
+    <measure implicit="no" number="5">
       <note>
         <pitch>
           <step>E</step>
@@ -3833,7 +3839,7 @@
       </note>
     </measure>
     <!--========================= Measure 6 ==========================-->
-    <measure number="6">
+    <measure implicit="no" number="6">
       <note>
         <pitch>
           <step>G</step>
@@ -3900,7 +3906,7 @@
       </note>
     </measure>
     <!--========================= Measure 7 ==========================-->
-    <measure number="7">
+    <measure implicit="no" number="7">
       <note>
         <pitch>
           <step>E</step>
@@ -4001,7 +4007,7 @@
       </note>
     </measure>
     <!--========================= Measure 8 ==========================-->
-    <measure number="8">
+    <measure implicit="no" number="8">
       <note>
         <pitch>
           <step>A</step>
@@ -4135,7 +4141,7 @@
       </note>
     </measure>
     <!--========================= Measure 9 ==========================-->
-    <measure number="9">
+    <measure implicit="no" number="9">
       <note>
         <pitch>
           <step>C</step>
@@ -4279,7 +4285,7 @@
       </note>
     </measure>
     <!--========================= Measure 10 =========================-->
-    <measure number="10">
+    <measure implicit="no" number="10">
       <note>
         <pitch>
           <step>C</step>
@@ -4383,7 +4389,7 @@
       </note>
     </measure>
     <!--========================= Measure 11 =========================-->
-    <measure number="11">
+    <measure implicit="no" number="11">
       <note>
         <pitch>
           <step>B</step>
@@ -4503,7 +4509,7 @@
       </note>
     </measure>
     <!--========================= Measure 12 =========================-->
-    <measure number="12">
+    <measure implicit="no" number="12">
       <note>
         <pitch>
           <step>E</step>
@@ -4621,7 +4627,7 @@
       </note>
     </measure>
     <!--========================= Measure 13 =========================-->
-    <measure number="13">
+    <measure implicit="no" number="13">
       <note>
         <pitch>
           <step>A</step>
@@ -4738,7 +4744,7 @@
       </note>
     </measure>
     <!--========================= Measure 14 =========================-->
-    <measure number="14">
+    <measure implicit="no" number="14">
       <note>
         <pitch>
           <step>A</step>
@@ -4773,9 +4779,9 @@
     </measure>
   </part>
   <!--=========================== Part 4 ===========================-->
-  <part id="Pe19c3ad413f56aace1e36a6bd897e5c3">
+  <part id="Pc980e7a014cbb01bdee3b22a563a3a03">
     <!--========================= Measure 1 ==========================-->
-    <measure number="1">
+    <measure implicit="no" number="1">
       <attributes>
         <divisions>10080</divisions>
         <time>
@@ -4917,7 +4923,7 @@
       </note>
     </measure>
     <!--========================= Measure 2 ==========================-->
-    <measure number="2">
+    <measure implicit="no" number="2">
       <note>
         <pitch>
           <step>A</step>
@@ -5037,7 +5043,7 @@
       </note>
     </measure>
     <!--========================= Measure 3 ==========================-->
-    <measure number="3">
+    <measure implicit="no" number="3">
       <note>
         <pitch>
           <step>D</step>
@@ -5160,7 +5166,7 @@
       </note>
     </measure>
     <!--========================= Measure 4 ==========================-->
-    <measure number="4">
+    <measure implicit="no" number="4">
       <note>
         <pitch>
           <step>F</step>
@@ -5298,7 +5304,7 @@
       </note>
     </measure>
     <!--========================= Measure 5 ==========================-->
-    <measure number="5">
+    <measure implicit="no" number="5">
       <note>
         <pitch>
           <step>A</step>
@@ -5413,7 +5419,7 @@
       </note>
     </measure>
     <!--========================= Measure 6 ==========================-->
-    <measure number="6">
+    <measure implicit="no" number="6">
       <note>
         <pitch>
           <step>E</step>
@@ -5479,7 +5485,7 @@
       </note>
     </measure>
     <!--========================= Measure 7 ==========================-->
-    <measure number="7">
+    <measure implicit="no" number="7">
       <note>
         <pitch>
           <step>A</step>
@@ -5582,7 +5588,7 @@
       </note>
     </measure>
     <!--========================= Measure 8 ==========================-->
-    <measure number="8">
+    <measure implicit="no" number="8">
       <note>
         <pitch>
           <step>A</step>
@@ -5716,7 +5722,7 @@
       </note>
     </measure>
     <!--========================= Measure 9 ==========================-->
-    <measure number="9">
+    <measure implicit="no" number="9">
       <note>
         <pitch>
           <step>E</step>
@@ -5733,7 +5739,7 @@
       </note>
     </measure>
     <!--========================= Measure 10 =========================-->
-    <measure number="10">
+    <measure implicit="no" number="10">
       <note>
         <pitch>
           <step>E</step>
@@ -5750,7 +5756,7 @@
       </note>
     </measure>
     <!--========================= Measure 11 =========================-->
-    <measure number="11">
+    <measure implicit="no" number="11">
       <note>
         <pitch>
           <step>E</step>
@@ -5817,7 +5823,7 @@
       </note>
     </measure>
     <!--========================= Measure 12 =========================-->
-    <measure number="12">
+    <measure implicit="no" number="12">
       <note>
         <pitch>
           <step>A</step>
@@ -5941,7 +5947,7 @@
       </note>
     </measure>
     <!--========================= Measure 13 =========================-->
-    <measure number="13">
+    <measure implicit="no" number="13">
       <note>
         <pitch>
           <step>D</step>
@@ -6056,7 +6062,7 @@
       </note>
     </measure>
     <!--========================= Measure 14 =========================-->
-    <measure number="14">
+    <measure implicit="no" number="14">
       <note>
         <pitch>
           <step>A</step>
