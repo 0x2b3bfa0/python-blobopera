@@ -2,11 +2,13 @@ name: release
 on:
   release:
     types: [created]
+  pull_request:
+  workflow_dispatch:
 jobs:
   release:
+    environment: pypi
     permissions:
       contents: read
-      pages: write
       id-token: write
     runs-on: ubuntu-latest
     steps:
@@ -14,10 +16,30 @@ jobs:
     - uses: astral-sh/setup-uv@v10.4.2
     - run: uv build
     - run: uv publish
+        --trusted-publishing ${{ github.event.pull_request.head.repo.fork && 'never' || 'always' }}
+        ${{ github.event_name != 'release' && '--dry-run' || '' }}
+  documentation:
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v7
+    - uses: astral-sh/setup-uv@v10.4.2
     - run: uv run --locked sphinx-apidoc -feo documentation/module . tests
     - run: uv run --locked sphinx-build -Wb html -c documentation -d documentation/module/_build/doctrees documentation/module/ documentation/module/_build/html/
-    - uses: actions/configure-pages@v6
     - uses: actions/upload-pages-artifact@v5
       with:
         path: ./documentation/module/_build/html
+  pages:
+    needs: documentation
+    if: github.event_name == 'release'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    steps:
     - uses: actions/deploy-pages@v5
+      id: deployment
