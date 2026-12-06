@@ -4,11 +4,15 @@ on:
     types: [created]
 jobs:
   release:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - run: pipx install poetry
-    - uses: actions/setup-python@v5
+    - uses: actions/setup-python@v7
       with:
         cache: poetry
         python-version: '3.10'
@@ -19,9 +23,8 @@ jobs:
       env:
         PYPI_TOKEN: ${{ steps.mint.outputs.api-token }}
     - run: poetry run poe document
-    - uses: peaceiris/actions-gh-pages@v3
+    - uses: actions/configure-pages@v6
+    - uses: actions/upload-pages-artifact@v5
       with:
-        github_token: ${{ github.token }}
-        publish_dir: ./documentation/module/_build/html
-        publish_branch: documentation
-        force_orphan: true
+        path: ./documentation/module/_build/html
+    - uses: actions/deploy-pages@v5
