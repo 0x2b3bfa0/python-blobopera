@@ -21,9 +21,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/0x2b3bfa0/python-blobopera"
-Repository = "https://github.com/0x2b3bfa0/python-blobopera"
-Documentation = "https://0x2b3bfa0.github.io/python-blobopera"
+homepage = "https://github.com/0x2b3bfa0/python-blobopera"
+repository = "https://github.com/0x2b3bfa0/python-blobopera"
+documentation = "https://0x2b3bfa0.github.io/python-blobopera"
 
 [project.scripts]
 blobopera = "blobopera.command:application"
