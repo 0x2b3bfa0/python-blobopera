@@ -31,7 +31,7 @@ class TimedPhoneme(proto.Message):
             blobs to sing out of tune.
     """
 
-    phoneme = proto.Field(Phoneme, number=1, optional=True)
+    phoneme = proto.Field(Phoneme, number=1, optional=True, json_name="name")
     duration = proto.Field(proto.FLOAT, number=2, optional=True)
 
 
@@ -125,9 +125,15 @@ class Note(proto.Message):
             sound.
     """
 
-    time = proto.Field(proto.FLOAT, number=1, optional=True)
-    pitch = proto.Field(proto.FLOAT, number=2, optional=True)
-    syllable = proto.Field(Syllable, number=3, optional=True)
+    time = proto.Field(
+        proto.FLOAT, number=1, optional=True, json_name="timeSeconds"
+    )
+    pitch = proto.Field(
+        proto.FLOAT, number=2, optional=True, json_name="midiPitch"
+    )
+    syllable = proto.Field(
+        Syllable, number=3, optional=True, json_name="librettoChunk"
+    )
     controlled = proto.Field(proto.BOOL, number=4, optional=True)
 
     @classmethod
@@ -218,7 +224,9 @@ class Part(proto.Message):
     """
 
     notes = proto.RepeatedField(Note, number=1)
-    start = proto.RepeatedField(TimedPhoneme, number=2)
+    start = proto.RepeatedField(
+        TimedPhoneme, number=2, json_name="startSuffix"
+    )
 
     @classmethod
     def from_part(
