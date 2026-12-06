@@ -508,5 +508,7 @@ class Recording(proto.Message):
                 part.append(rest)
 
         metadata = music21.metadata.Metadata(composer=composer, title=title)
-        score = music21.stream.Score([metadata] + parts)
+        score = music21.stream.Score()
+        for element in [metadata] + parts:
+            score.insert(0, element)
         return score
