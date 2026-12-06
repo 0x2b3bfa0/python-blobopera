@@ -278,20 +278,22 @@ class Part(proto.Message):
             # Extract the start consonants so they can be moved to the previous
             # note, as every note must begin with a vowel in order to produce
             # any sound.
-            start = []
+            start_consonants = []
             while phonemes:
                 phoneme = phonemes[0]
                 if phoneme.is_vowel():
                     break
                 else:
-                    start.append(phoneme)
+                    start_consonants.append(phoneme)
                     phonemes.pop(0)
 
             # Syllable is only being used for the conversion to timed phonemes.
-            timed = Syllable.from_phonemes([Phoneme.SILENCE] + start).suffix
+            timed = Syllable.from_phonemes(
+                [Phoneme.SILENCE] + start_consonants
+            ).suffix
 
             # XXX Workaround bug in proto-plus
-            if not start:
+            if not start_consonants:
                 timed = []
 
             # If there is a previous note, append the consonants to it. Else,
