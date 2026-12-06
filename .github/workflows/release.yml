@@ -11,18 +11,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v7
-    - run: pipx install poetry
-    - uses: actions/setup-python@v7
+    - uses: astral-sh/setup-uv@v10.4.2
       with:
-        cache: poetry
         python-version: '3.10'
-    - run: poetry install
-    - uses: tschm/token-mint-action@v1.0.3
-      id: mint
-    - run: poetry publish --build -u __token__ -p $PYPI_TOKEN
-      env:
-        PYPI_TOKEN: ${{ steps.mint.outputs.api-token }}
-    - run: poetry run poe document
+    - run: uv build
+    - run: uv publish
+    - run: uv run --locked sphinx-apidoc -feo documentation/module . tests
+    - run: uv run --locked sphinx-build -Wb html -c documentation -d documentation/module/_build/doctrees documentation/module/ documentation/module/_build/html/
     - uses: actions/configure-pages@v6
     - uses: actions/upload-pages-artifact@v5
       with:

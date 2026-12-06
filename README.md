@@ -77,19 +77,27 @@ real lyrics, loosely inspired by [OverlappingElvis/blob-opera-midi][2].
    $ cd python-blobopera
    ```
 
-2. Install the dependencies with [poetry][11]:
+2. Install the dependencies with [uv][11]:
    ```console
-   $ poetry install
+   $ uv sync
    ```
 
-4. Run the command-line tool:
+3. Run the command-line tool:
    ```console
-   $ poetry run blobopera
+   $ uv run blobopera
    ```
 
-3. Run the module tests:
+4. Run the module tests:
    ```console
-   $ poetry run poe all
+   $ uv run coverage run -m pytest
+   $ uv run coverage report -m
+   ```
+
+5. Build the documentation:
+   ```console
+   $ uv run typer blobopera.command utils docs --output documentation/command/README.md --name blobopera
+   $ uv run sphinx-apidoc -feo documentation/module . tests
+   $ uv run sphinx-build -Wb html -c documentation -d documentation/module/_build/doctrees documentation/module/ documentation/module/_build/html/
    ```
 
 [1]: https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw
@@ -100,7 +108,7 @@ real lyrics, loosely inspired by [OverlappingElvis/blob-opera-midi][2].
 [6]: https://en.wikipedia.org/wiki/O_Come,_All_Ye_Faithful
 [7]: https://musescore.com/user/29729/scores/416701
 [8]: https://github.com/Xmader/musescore-downloader
-[11]: https://python-poetry.org/docs/
+[11]: https://docs.astral.sh/uv/
 [12]: ./documentation/command
 [13]: https://g.co/arts/vFxPVuuTATXNvX9F8
 [14]: https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)#IV._Finale

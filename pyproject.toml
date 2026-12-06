@@ -1,39 +1,50 @@
-[tool.poetry]
+[project]
 name = "blobopera"
 version = "1.0.3"
 description = "Unofficial toolkit for Google Arts & Culture Blob Opera"
-authors = ["Helio Machado <0x2b3bfa0@googlemail.com>"]
-maintainers = ["Helio Machado <0x2b3bfa0@googlemail.com>"]
+authors = [{ name = "Helio Machado", email = "0x2b3bfa0@googlemail.com" }]
+requires-python = ">=3.9"
 readme = "README.md"
 license = "GPL-3.0-or-later"
-homepage = "https://github.com/0x2b3bfa0/python-blobopera"
-repository = "https://github.com/0x2b3bfa0/python-blobopera"
-documentation = "https://0x2b3bfa0.github.io/python-blobopera"
+license-files = ["LICENSE"]
+maintainers = [{ name = "Helio Machado", email = "0x2b3bfa0@googlemail.com" }]
+dependencies = [
+    "music21>=6.3.0,<7",
+    "requests>=2.25.1,<3",
+    "matplotlib>=3.3.3,<4",
+    "numpy>=1.19.4,<2",
+    "protobuf==3.14.0",
+    "proto-plus>=1.13.0,<2",
+    "typer[all]>=0.3.2,<0.4",
+    "colorama>=0.4.4,<0.5",
+    "more-itertools>=8.6.0,<9",
+]
 
-[tool.poetry.dependencies]
-python = "^3.9"
-music21 = "^6.3.0"
-requests = "^2.25.1"
-matplotlib = "^3.3.3"
-numpy = "^1.19.4"
-protobuf = "=3.14.0"
-proto-plus = "^1.13.0"
-typer = {extras = ["all"], version = "^0.3.2"}
-colorama = "^0.4.4"
-more-itertools = "^8.6.0"
+[project.urls]
+Homepage = "https://github.com/0x2b3bfa0/python-blobopera"
+Repository = "https://github.com/0x2b3bfa0/python-blobopera"
+Documentation = "https://0x2b3bfa0.github.io/python-blobopera"
 
-[tool.poetry.group.dev.dependencies]
-grpcio-tools = "^1.34.0"
-pytest = "^6.2.5"
-typer-cli = "^0.0.11"
-coverage = {extras = ["toml"], version = "^5.3.1"}
-responses = "^0.12.1"
-poethepoet = "^0.9.0"
-furo = "^2020.12.30-beta.24"
-Sphinx = "^3.4.3"
-
-[tool.poetry.scripts]
+[project.scripts]
 blobopera = "blobopera.command:application"
+
+[dependency-groups]
+dev = [
+    "grpcio-tools>=1.34.0,<2",
+    "pytest>=6.2.5,<7",
+    "typer-cli>=0.0.11,<0.0.12",
+    "coverage[toml]>=5.3.1,<6",
+    "responses>=0.12.1,<0.13",
+    "furo>=2020.12.30b24,<2021",
+    "Sphinx>=3.4.3,<4",
+]
+
+[tool.uv.build-backend]
+module-root = ""
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14"]
+build-backend = "uv_build"
 
 [tool.ruff]
 line-length = 79
@@ -46,17 +57,3 @@ omit = [".*", "*/site-packages/*"]
 
 [tool.coverage.report]
 fail_under = 80
-
-[tool.poe.tasks]
-test = "pytest"
-coverage = {"shell" = "coverage run -m pytest; coverage report -m"}
-document-command = "typer blobopera.command utils docs --output documentation/command/README.md --name blobopera"
-document-module-generate = "sphinx-apidoc -feo documentation/module . tests"
-document-module-build = "sphinx-build -Wb html -c documentation -d documentation/module/_build/doctrees documentation/module/ documentation/module/_build/html/"
-document-module = ["document-module-generate", "document-module-build"]
-document = ["document-command", "document-module"]
-all = ["coverage", "document"]
-
-[build-system]
-requires = ["poetry-core>=1.0.0"]
-build-backend = "poetry.core.masonry.api"
