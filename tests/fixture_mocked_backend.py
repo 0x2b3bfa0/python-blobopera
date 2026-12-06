@@ -3,8 +3,8 @@ import re
 import secrets
 from dataclasses import dataclass
 
-import pytest  # type: ignore
-import responses  # type: ignore
+import pytest
+import responses
 
 
 @pytest.fixture()

@@ -1,4 +1,4 @@
-import pytest  # type: ignore
+import pytest
 from typer.testing import CliRunner
 
 from blobopera import command

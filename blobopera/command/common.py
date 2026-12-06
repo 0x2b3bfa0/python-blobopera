@@ -10,7 +10,7 @@ from typing import Type
 import typer
 from google.protobuf.json_format import ParseError
 from google.protobuf.message import DecodeError, EncodeError
-from proto import Message  # type: ignore
+from proto import Message
 
 
 class ConvertFormat(str, Enum):
@@ -136,9 +136,7 @@ def parse(data: bytes, message: Type[Message]) -> Message:
         return result
 
 
-def convert(
-    input: bytes, format: ConvertFormat, message: Type[Message]
-) -> bytes:
+def convert(input: bytes, format: str, message: Type[Message]) -> bytes:
     """Convert a Protocol Buffer message between its representations.
 
     Arguments:

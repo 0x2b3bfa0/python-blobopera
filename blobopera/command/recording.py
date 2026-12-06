@@ -3,7 +3,7 @@
 import tempfile
 from pathlib import Path
 
-import music21  # type: ignore
+import music21
 import typer
 
 from ..languages import GenericLanguage, RandomLanguage
@@ -129,13 +129,14 @@ def _import(  # Prepend an underscore because import is a reserved keyword.
         e.g. Seoul or London.
     """
 
-    if language == common.PhonemeLanguage.GENERIC:
-        language = GenericLanguage
-    if language == common.PhonemeLanguage.RANDOM:
-        language = RandomLanguage
-
     score = music21.converter.parse(input)
     parts = soprano_part, alto_part, tenor_part, bass_part
+
+    if isinstance(score, music21.stream.Opus):
+        typer.echo("Error: multiple pieces detected.", err=True)
+        raise typer.Exit(code=1)
+    elif isinstance(score, music21.stream.Part):
+        score = music21.stream.Score([score])
 
     if len(score.parts) == 0:
         typer.echo("Error: no parts detected.", err=True)
@@ -146,7 +147,10 @@ def _import(  # Prepend an underscore because import is a reserved keyword.
     recording = Recording.from_score(
         score=score,
         theme=Theme[theme.value],
-        language=language,
+        language={
+            common.PhonemeLanguage.GENERIC: GenericLanguage,
+            common.PhonemeLanguage.RANDOM: RandomLanguage,
+        }[language],
         tempo=tempo,
         parts=parts,
         fill=Phoneme[fill.value],

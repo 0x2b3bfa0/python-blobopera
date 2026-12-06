@@ -6,7 +6,7 @@ Note:
     from other languages, like the German vowels ü, ö and ä.
 """
 
-import proto  # type: ignore
+import proto
 
 __protobuf__ = proto.module(package=__name__)
 
