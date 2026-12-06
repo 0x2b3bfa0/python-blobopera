@@ -152,9 +152,7 @@ def convert(
 
     structure = parse(input, message)
     if format == ConvertFormat.JSON:
-        data: bytes = message.to_json(
-            structure, always_print_fields_with_no_presence=False
-        ).encode()
+        data: bytes = message.to_json(structure).encode()
     elif format == ConvertFormat.BINARY:
         data = message.serialize(structure)
     else:
