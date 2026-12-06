@@ -3,11 +3,11 @@ name = "blobopera"
 version = "1.0.3"
 description = "Unofficial toolkit for Google Arts & Culture Blob Opera"
 authors = [{ name = "Helio Machado", email = "0x2b3bfa0@googlemail.com" }]
+maintainers = [{ name = "Helio Machado", email = "0x2b3bfa0@googlemail.com" }]
 requires-python = ">=3.9"
 readme = "README.md"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
-maintainers = [{ name = "Helio Machado", email = "0x2b3bfa0@googlemail.com" }]
 dependencies = [
     "music21>=6.3.0,<7",
     "requests>=2.25.1,<3",
