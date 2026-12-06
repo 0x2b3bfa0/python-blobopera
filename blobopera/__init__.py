@@ -1,3 +1,5 @@
 """Unofficial Blob Opera toolkit."""
 
-__version__ = "1.0.2"
+from importlib.metadata import version
+
+__version__ = version(__name__)

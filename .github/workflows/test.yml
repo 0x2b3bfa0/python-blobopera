@@ -7,24 +7,15 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        action:
-        - test
-        - coverage
     steps:
-    - run: pipx install poetry
-    - uses: actions/checkout@v4
-    - uses: actions/setup-python@v5
+    - uses: actions/checkout@v7
+    - uses: astral-sh/setup-uv@v10.4.2
       with:
-        cache: poetry
         python-version: '3.10'
-    - run: poetry install
-    - run: poetry run poe ${{ matrix.action }}
+    - run: uv run --locked coverage run -m pytest
+    - run: uv run --locked coverage report -m
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: pre-commit/action@v3.0.1
-        env:
-          SKIP: poetry-lock
+    - uses: actions/checkout@v7
+    - uses: pre-commit/action@v3.0.1

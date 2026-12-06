@@ -47,7 +47,7 @@ Users that are in the know can build an extended descriptor in order to retrieve
 ## Demonstration
 
 ```console
-$ poetry run blobopera recording download https://g.co/arts/4NXntRPm8ut1ViL2A file.zip
+$ uv run blobopera recording download https://g.co/arts/4NXntRPm8ut1ViL2A file.zip
 $ unzip file.zip
 Archive:  file.zip
  extracting: message.txt
