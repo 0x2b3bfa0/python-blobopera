@@ -257,8 +257,8 @@ class Part(proto.Message):
         # Time the notes in seconds, following the tempo marks of the score.
         score = part.sites.getObjByClass(music21.stream.Score) or part
         seconds = {
-            e["element"]: (e["offsetSeconds"], e["durationSeconds"])
-            for e in score.flatten().secondsMap
+            cue["element"]: (cue["offsetSeconds"], cue["durationSeconds"])
+            for cue in score.flatten().secondsMap
         }
 
         result = self()
