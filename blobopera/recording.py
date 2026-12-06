@@ -255,13 +255,14 @@ class Part(proto.Message):
         )
 
         # Time the notes in seconds, following the tempo marks of the score.
-        score = part.sites.getObjByClass(music21.stream.Score) or part
         seconds = {
             bundle["element"]: (
                 bundle["offsetSeconds"],
                 bundle["durationSeconds"],
             )
-            for bundle in score.flatten().secondsMap
+            for bundle in part.sites.getObjByClass(music21.stream.Score)
+            .flatten()
+            .secondsMap
         }
 
         result = self()
