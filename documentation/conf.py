@@ -2,10 +2,10 @@ import datetime
 import importlib.metadata
 import pathlib
 
-import toml
+import tomllib
 
-with open(pathlib.Path(__file__).parents[1] / "pyproject.toml", "r") as file:
-    pyproject_toml = toml.load(file)
+with open(pathlib.Path(__file__).parents[1] / "pyproject.toml", "rb") as file:
+    pyproject_toml = tomllib.load(file)
 
 copyright = str(datetime.date.today().year)  # noqa: A001
 project = pyproject_toml["project"]["name"]

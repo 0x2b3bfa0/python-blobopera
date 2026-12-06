@@ -31,7 +31,7 @@ class TimedPhoneme(proto.Message):
         end (float): The absolute end time, in seconds.
     """
 
-    phoneme = proto.Field(Phoneme, number=1, optional=True, json_name="name")
+    phoneme = proto.Field(Phoneme, number=1, optional=True)
     start = proto.Field(proto.FLOAT, number=2, optional=True)
     end = proto.Field(proto.FLOAT, number=3, optional=True)
 
@@ -44,9 +44,7 @@ class Fragment(proto.Message):
             :py:class:`TimedPhoneme` objects.
     """
 
-    phonemes = proto.RepeatedField(
-        TimedPhoneme, number=1, optional=True, json_name="notes"
-    )
+    phonemes = proto.RepeatedField(TimedPhoneme, number=1)
 
 
 class Corpus(proto.Message):
@@ -57,6 +55,4 @@ class Corpus(proto.Message):
             :py:class:`Fragment` objects.
     """
 
-    fragments = proto.RepeatedField(
-        Fragment, number=1, optional=True, json_name="librettos"
-    )
+    fragments = proto.RepeatedField(Fragment, number=1)

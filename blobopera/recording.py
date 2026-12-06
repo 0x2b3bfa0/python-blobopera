@@ -31,7 +31,7 @@ class TimedPhoneme(proto.Message):
             blobs to sing out of tune.
     """
 
-    phoneme = proto.Field(Phoneme, number=1, optional=True, json_name="name")
+    phoneme = proto.Field(Phoneme, number=1, optional=True)
     duration = proto.Field(proto.FLOAT, number=2, optional=True)
 
 
@@ -50,7 +50,7 @@ class Syllable(proto.Message):
     """
 
     vowel = proto.Field(TimedPhoneme, number=1, optional=True)
-    suffix = proto.RepeatedField(TimedPhoneme, number=2, optional=True)
+    suffix = proto.RepeatedField(TimedPhoneme, number=2)
 
     @classmethod
     def from_phonemes(
@@ -125,13 +125,9 @@ class Note(proto.Message):
             sound.
     """
 
-    time = proto.Field(
-        proto.FLOAT, number=1, optional=True, json_name="timeSeconds"
-    )
+    time = proto.Field(proto.FLOAT, number=1, optional=True)
     pitch = proto.Field(proto.FLOAT, number=2, optional=True)
-    syllable = proto.Field(
-        Syllable, number=3, optional=True, json_name="librettoChunk"
-    )
+    syllable = proto.Field(Syllable, number=3, optional=True)
     controlled = proto.Field(proto.BOOL, number=4, optional=True)
 
     @classmethod
@@ -221,10 +217,8 @@ class Part(proto.Message):
             consonant as part of the first note in the song.
     """
 
-    notes = proto.RepeatedField(Note, number=1, optional=True)
-    start = proto.RepeatedField(
-        TimedPhoneme, number=2, optional=True, json_name="startSuffix"
-    )
+    notes = proto.RepeatedField(Note, number=1)
+    start = proto.RepeatedField(TimedPhoneme, number=2)
 
     @classmethod
     def from_part(
@@ -248,7 +242,7 @@ class Part(proto.Message):
         """
         notes = (
             event
-            for event in part.flat
+            for event in part.flatten()
             if isinstance(event, music21.note.GeneralNote)
         )
 
@@ -381,6 +375,12 @@ class Part(proto.Message):
         # time of the current note to the absolute start time of the next note.
         for note, next_note in zip(notes, notes[1:]):
             note.quarterLength = next_note.offset - note.offset
+            # Notes sharing a start time get no duration, which MusicXML can't
+            # represent: keep them as grace notes and drop such rests.
+            if note.quarterLength == 0:
+                if isinstance(note, music21.note.Rest):
+                    continue
+                note = note.getGrace()
             part.append(note)
 
         # We can't determine the duration of the last note, as there isn't
@@ -413,7 +413,7 @@ class Recording(proto.Message):
     """
 
     theme = proto.Field(Theme, number=1, optional=True)
-    parts = proto.RepeatedField(Part, number=2, optional=True)
+    parts = proto.RepeatedField(Part, number=2)
     location = proto.Field(Location, number=3, optional=True)
 
     @classmethod
