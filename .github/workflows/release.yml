@@ -1,26 +1,23 @@
 name: release
-
 on:
   release:
     types: [created]
-  workflow_dispatch:
-
 jobs:
-  build:
+  release:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v2
-    - name: Configure
-      uses: actions/setup-python@v2
+    - uses: actions/checkout@v7
+    - uses: astral-sh/setup-uv@v10.4.2
+    - run: uv build
+    - run: uv publish
+    - run: uv run --locked sphinx-apidoc -feo documentation/module . tests
+    - run: uv run --locked sphinx-build -Wb html -c documentation -d documentation/module/_build/doctrees documentation/module/ documentation/module/_build/html/
+    - uses: actions/configure-pages@v6
+    - uses: actions/upload-pages-artifact@v5
       with:
-        python-version: 3.9
-    - name: Install
-      run: |
-        python -m pip install --upgrade pip
-        pip install poetry
-        poetry install
-    - name: Run
-      run: |
-        poetry publish --build -u __token__ -p "${PYPI_TOKEN}"
-      env:
-        PYPI_TOKEN: ${{secrets.PYPI_TOKEN}}
+        path: ./documentation/module/_build/html
+    - uses: actions/deploy-pages@v5

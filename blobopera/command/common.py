@@ -3,6 +3,7 @@
 This file provides data import functions and some shared defaults and
 enumerations used by choice-like subcommand options.
 """
+
 from enum import Enum
 from typing import Type
 
@@ -73,8 +74,8 @@ class FillPhoneme(str, Enum):
     SILENCE = "SILENCE"
     A = "A"
     E = "E"
-    I = "I"
-    O = "O"
+    I = "I"  # noqa: E741
+    O = "O"  # noqa: E741
     U = "U"
 
 
@@ -83,11 +84,28 @@ DefaultFillPhoneme = typer.Option(FillPhoneme.U, case_sensitive=False)
 
 class InterfaceTheme(str, Enum):
     NORMAL = "NORMAL"
-    FESTIVE = "FESTIVE"
+    CHRISTMAS = "CHRISTMAS"
+    NEWYEARS = "NEWYEARS"
 
 
 DefaultInterfaceTheme = typer.Option(
     InterfaceTheme.NORMAL, case_sensitive=False
+)
+
+
+class InterfaceLocation(str, Enum):
+    BLOBPERAHOUSE = "BLOBPERAHOUSE"
+    LONDON = "LONDON"
+    NEWYORK = "NEWYORK"
+    HACKNEY = "HACKNEY"
+    PARIS = "PARIS"
+    CAPETOWN = "CAPETOWN"
+    MEXICOCITY = "MEXICOCITY"
+    SEOUL = "SEOUL"
+
+
+DefaultInterfaceLocation = typer.Option(
+    InterfaceLocation.BLOBPERAHOUSE, case_sensitive=False
 )
 
 

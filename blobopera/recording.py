@@ -6,6 +6,7 @@ import proto  # type: ignore
 from more_itertools import split_before, windowed_complete
 
 from .languages import GenericLanguage, Language
+from .location import Location
 from .phoneme import Phoneme
 from .theme import Theme
 
@@ -49,7 +50,7 @@ class Syllable(proto.Message):
     """
 
     vowel = proto.Field(TimedPhoneme, number=1, optional=True)
-    suffix = proto.RepeatedField(TimedPhoneme, number=2, optional=True)
+    suffix = proto.RepeatedField(TimedPhoneme, number=2)
 
     @classmethod
     def from_phonemes(
@@ -127,7 +128,9 @@ class Note(proto.Message):
     time = proto.Field(
         proto.FLOAT, number=1, optional=True, json_name="timeSeconds"
     )
-    pitch = proto.Field(proto.FLOAT, number=2, optional=True)
+    pitch = proto.Field(
+        proto.FLOAT, number=2, optional=True, json_name="midiPitch"
+    )
     syllable = proto.Field(
         Syllable, number=3, optional=True, json_name="librettoChunk"
     )
@@ -204,116 +207,6 @@ class Note(proto.Message):
         note.phonemes = Syllable.to_phonemes(self.syllable)
         return note
 
-class Tempo():
-    """Tempo: speed of notes
-
-    This class contains information of a tempo block.
-
-    Attributes:
-        tempo: tempo = N means 1 minute contains N referent note.
-        referent: duration of a referent note. 1 for a quarter, 2 for a half, etc.
-        offset: The offset of the start of this tempo block.
-    """
-    tempo = 60
-    referent = 1.0
-    offset = 0.0
-    
-    @classmethod
-    def from_tempo(
-        self,
-        tempo_obj: music21.tempo.MetronomeMark
-    ):
-        """Create a Tempo object from music21.tempo.MetronomeMark
-
-        Arguments:
-            tempo_obj = target music21.tempo.MetronomeMark object
-
-        Returns:
-            An instance of Tempo object.
-        """
-        result = self()
-        result.tempo = tempo_obj.number
-        result.referent = tempo_obj.referent.quarterLength
-        result.offset = tempo_obj.offset
-        
-        return result
-
-
-
-class Tempo_List():
-    """Tempo_List: Contains all tempo variation in the whole part
-
-    This class contains all the tempo change in the whole recording.
-
-    Note that since usually only the first part (instrument) contains
-    tempo block, This information should be derived from the first part, 
-    and stored for use in the following parts
-
-    Attributes:
-        tempo_list: A list that contains all the tempo information
-    """
-
-    tempo_list = []
-    _offset_map = {}
-
-    @classmethod
-    def tempos_from_part(
-        self,
-        part: music21.stream.Part
-    ):
-        """Derive tempo information from music21 part
-
-        Arguments:
-            part: music21 Part that contains tempo information
-
-        Returns:
-            An instance of Tempo_List object.
-
-        """
-        tempos = (
-            event
-            for event in part.flat
-            if isinstance(event, music21.tempo.MetronomeMark)
-        )
-
-        result = self()
-        tot_seconds = 0.0 # total seconds till this tempo change
-        for tempo_obj in tempos:
-            tempo = Tempo.from_tempo(tempo_obj)
-            if result.tempo_list:
-                last_tempo = result.tempo_list[-1]
-                # offset = beat number
-                tot_seconds += (tempo.offset - last_tempo.offset) \
-                     * 60 / (last_tempo.tempo * last_tempo.referent)
-            result._offset_map[tempo.offset] = tot_seconds
-            result.tempo_list.append(tempo)
-        
-        # If no tempo info is contained, use tempo=60 as default
-        if not result.tempo_list:
-            result.tempo_list.append(Tempo())
-            result._offset_map[0.0] = 0.0
-
-        return result
-    
-    def offset_to_seconds(self, offset:float) -> float:
-        """Input a offset and return the actual time in seconds
-
-        A Quick function to convert offset into real seconds.
-        Basically offset is measured in beats, rather than second.
-
-        Arguments:
-            offset: the offset to convert.
-
-        Returns:
-            The corresponding second, to be used later.
-        """
-        key_offset = max((o for o in self._offset_map.keys() if o<=offset))
-        current_tempo = next((t for t in self.tempo_list if t.offset==key_offset))
-        seconds = self._offset_map[key_offset] + (offset - current_tempo.offset) \
-            * 60 / (current_tempo.tempo * current_tempo.referent)
-        return seconds
-
-
 
 class Part(proto.Message):
     """Singer Part - protocol buffer message.
@@ -330,9 +223,9 @@ class Part(proto.Message):
             consonant as part of the first note in the song.
     """
 
-    notes = proto.RepeatedField(Note, number=1, optional=True)
+    notes = proto.RepeatedField(Note, number=1)
     start = proto.RepeatedField(
-        TimedPhoneme, number=2, optional=True, json_name="startSuffix"
+        TimedPhoneme, number=2, json_name="startSuffix"
     )
 
     @classmethod
@@ -342,7 +235,6 @@ class Part(proto.Message):
         language: Type[Language] = GenericLanguage,
         tempo: float = 1.0,
         fill: Phoneme = Phoneme.SILENCE,
-        tempo_info: Tempo_List = None
     ):
         """Create a Blob Opera part from a music21 part.
 
@@ -351,7 +243,6 @@ class Part(proto.Message):
             language: The absolute start offset of the note, in seconds.
             tempo: The tempo correction factor; 0.5 makes it twice as slow.
             fill: The phoneme to use if none of the notes has lyrics.
-            tempo_info: The tempo information derived from music21 part directly.
 
         Returns:
             An instance of this class containing the basic information required
@@ -359,7 +250,7 @@ class Part(proto.Message):
         """
         notes = (
             event
-            for event in part.flat
+            for event in part.flatten()
             if isinstance(event, music21.note.GeneralNote)
         )
 
@@ -425,7 +316,7 @@ class Part(proto.Message):
             # corresponding syllable fragment.
             for index, syllable in enumerate(syllables):
                 duration = current.quarterLength / len(syllables)
-                time = tempo_info.offset_to_seconds(current.offset + index * duration) / tempo
+                time = (current.offset + index * duration) / tempo
 
                 # Try to determine a fallback pitch for filling the decay time
                 # before rests, so there isn't a low hum.
@@ -492,7 +383,10 @@ class Part(proto.Message):
         # time of the current note to the absolute start time of the next note.
         for note, next_note in zip(notes, notes[1:]):
             note.quarterLength = next_note.offset - note.offset
-            part.append(note)
+            if note.quarterLength:
+                part.append(note)
+            elif not note.isRest:
+                part.append(note.getGrace())
 
         # We can't determine the duration of the last note, as there isn't
         # any further element to subtract the duration from, so we append it
@@ -524,7 +418,8 @@ class Recording(proto.Message):
     """
 
     theme = proto.Field(Theme, number=1, optional=True)
-    parts = proto.RepeatedField(Part, number=2, optional=True)
+    parts = proto.RepeatedField(Part, number=2)
+    location = proto.Field(Location, number=3, optional=True)
 
     @classmethod
     def from_score(
@@ -535,6 +430,7 @@ class Recording(proto.Message):
         tempo: float = 1.0,
         parts: Tuple[int] = (0, 0, 0, 0),
         fill: Phoneme = Phoneme.SILENCE,
+        location: Location = Location.BLOBPERAHOUSE,
     ):
         """Create a Blob Opera recording from a music21 score.
 
@@ -566,17 +462,13 @@ class Recording(proto.Message):
         if len(parts) != 4:
             raise ValueError("recordings require exactly four tracks")
         try:
-            # derive tempo information from part 1, by default
-            tempo_info = Tempo_List.tempos_from_part(score.parts[0])
-
-            recording = Recording(theme=theme)
+            recording = Recording(theme=theme, location=location)
             for index in parts:
                 part = Part.from_part(
                     score.parts[index],
                     language,
                     tempo,
                     fill,
-                    tempo_info,
                 )
                 recording.parts.append(part)
         except IndexError:
@@ -612,6 +504,9 @@ class Recording(proto.Message):
                 rest.duration.quarterLength = maximum - part.highestTime
                 part.append(rest)
 
-        metadata = music21.metadata.Metadata(composer=composer, title=title)
-        score = music21.stream.Score([metadata] + parts)
+        score = music21.stream.Score(parts)
+        score.metadata = music21.metadata.Metadata(
+            composer=composer, title=title
+        )
+
         return score

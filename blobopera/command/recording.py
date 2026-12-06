@@ -1,4 +1,5 @@
 """Operate with recording files and scores."""
+
 import tempfile
 from pathlib import Path
 
@@ -6,6 +7,7 @@ import music21  # type: ignore
 import typer
 
 from ..languages import GenericLanguage, RandomLanguage
+from ..location import Location
 from ..phoneme import Phoneme
 from ..recording import Recording
 from ..theme import Theme
@@ -52,7 +54,7 @@ def upload(
     IDENTIFIER: displays the raw recording identifier as
     returned by the server.
 
-    LINK: displays a full link to the recording player, inluding the encoded
+    LINK: displays a full link to the recording player, including the encoded
     recording identifier as a parameter.
 
     SHORT: displays a shortened version of the aforementioned link.
@@ -87,6 +89,7 @@ def _import(  # Prepend an underscore because import is a reserved keyword.
     theme: common.InterfaceTheme = common.DefaultInterfaceTheme,
     language: common.PhonemeLanguage = common.DefaultPhonemeLanguage,
     fill: common.FillPhoneme = common.DefaultFillPhoneme,
+    location: common.InterfaceLocation = common.DefaultInterfaceLocation,
     soprano_part: int = 0,
     alto_part: int = 1,
     tenor_part: int = -2,
@@ -121,6 +124,9 @@ def _import(  # Prepend an underscore because import is a reserved keyword.
         Tempo: this value modifies the global tempo by the specified amount;
         0.5 would slow down the piece to half its original speed, and 2.0
         would make it twice as quicker.
+
+        Location: the location (i.e. background image) of the recording, like
+        e.g. Seoul or London.
     """
 
     if language == common.PhonemeLanguage.GENERIC:
@@ -144,6 +150,7 @@ def _import(  # Prepend an underscore because import is a reserved keyword.
         tempo=tempo,
         parts=parts,
         fill=Phoneme[fill.value],
+        location=Location[location.value],
     )
 
     output.write(

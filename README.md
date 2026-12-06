@@ -1,23 +1,14 @@
 <h1 align="center">Blob Opera Toolkit</h1>
 
 <p align="center">
-    <a href="https://github.com/0x2b3bfa0/python-blobopera/actions">
-        <img alt="test" src="https://github.com/0x2b3bfa0/python-blobopera/workflows/test/badge.svg?branch=main">
-    </a>
-    <a href="https://github.com/0x2b3bfa0/python-blobopera/actions">
-        <img alt="lint" src="https://github.com/0x2b3bfa0/python-blobopera/workflows/lint/badge.svg?branch=main">
-    </a>
-    <a href="https://github.com/0x2b3bfa0/python-blobopera/actions">
-        <img alt="lint" src="https://github.com/0x2b3bfa0/python-blobopera/workflows/coverage/badge.svg?branch=main">
+    <a href="https://github.com/0x2b3bfa0/python-blobopera/actions/workflows/test.yml">
+        <img alt="test" src="https://github.com/0x2b3bfa0/python-blobopera/actions/workflows/test.yml/badge.svg?branch=main">
     </a>
     <a href="https://pypi.org/project/blobopera">
         <img alt="package" src="https://badge.fury.io/py/blobopera.svg">
     </a>
     <a href="https://www.gnu.org/licenses/gpl-3.0">
         <img alt="license" src="https://img.shields.io/badge/license-GPL3-blue.svg">
-    </a>
-    <a href="https://github.com/psf/black">
-        <img alt="Code style: black" src="https://img.shields.io/badge/code%20style-black-000000.svg">
     </a>
 </p>
 
@@ -39,6 +30,7 @@ real lyrics, loosely inspired by [OverlappingElvis/blob-opera-midi][2].
 * **[O Magnum Mysterium (Brian Schmidt)][25]** ([_contributed sample_][26])
 * **[Ave Verum Corpus (Mozart)][27]** ([_contributed sample_][28])
 * **[Cum Sancto Spiritu - Gloria (Vivaldi)][29]** ([_contributed sample_][30])
+* **[Bohemian Rhapsody (Queen)][31]** ([_contributed sample_][32])
 
 
 :book:&nbsp;&nbsp;**Want to contribute a new sample? Click [here][24]!**
@@ -85,19 +77,27 @@ real lyrics, loosely inspired by [OverlappingElvis/blob-opera-midi][2].
    $ cd python-blobopera
    ```
 
-2. Install the dependencies with [poetry][11]:
+2. Install the dependencies with [uv][11]:
    ```console
-   $ poetry install
+   $ uv sync
    ```
 
-4. Run the command-line tool:
+3. Run the command-line tool:
    ```console
-   $ poetry run blobopera
+   $ uv run blobopera
    ```
 
-3. Run the module tests:
+4. Run the module tests:
    ```console
-   $ poetry run poe all
+   $ uv run coverage run -m pytest
+   $ uv run coverage report -m
+   ```
+
+5. Build the documentation:
+   ```console
+   $ uv run typer blobopera.command utils docs --output documentation/command/README.md --name blobopera
+   $ uv run sphinx-apidoc -feo documentation/module . tests
+   $ uv run sphinx-build -Wb html -c documentation -d documentation/module/_build/doctrees documentation/module/ documentation/module/_build/html/
    ```
 
 [1]: https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw
@@ -108,7 +108,7 @@ real lyrics, loosely inspired by [OverlappingElvis/blob-opera-midi][2].
 [6]: https://en.wikipedia.org/wiki/O_Come,_All_Ye_Faithful
 [7]: https://musescore.com/user/29729/scores/416701
 [8]: https://github.com/Xmader/musescore-downloader
-[11]: https://python-poetry.org/docs/
+[11]: https://docs.astral.sh/uv/
 [12]: ./documentation/command
 [13]: https://g.co/arts/vFxPVuuTATXNvX9F8
 [14]: https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)#IV._Finale
@@ -128,3 +128,5 @@ real lyrics, loosely inspired by [OverlappingElvis/blob-opera-midi][2].
 [28]: https://github.com/0x2b3bfa0/python-blobopera/issues/7
 [29]: https://g.co/arts/77abQGtdkV72N3oW7
 [30]: https://github.com/0x2b3bfa0/python-blobopera/issues/8
+[31]: https://g.co/arts/NTkrPLNfAwpRQejY7
+[32]: mailto:rogercloud10@gmail.com

@@ -3,6 +3,7 @@
 This language module provides random lyrics as seen in the default Blob Opera
 carols. It should be avoided, whenever desirable, in favor of actual lyrics.
 """
+
 import random
 from typing import Callable, List
 
@@ -60,7 +61,7 @@ class RandomLanguage(Language):
             raise ValueError("random language doesn't accept lyrics")
 
         # Seed the pseudorandom generator with the absolute note start time.
-        self.random.seed(current.offset)
+        self.random.seed(hash(current.offset))
 
         # Return a random vowel and a random consonant.
         return [self.pick(Phoneme.is_vowel), self.pick(Phoneme.is_consonant)]
