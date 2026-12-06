@@ -12,8 +12,6 @@ jobs:
     steps:
     - uses: actions/checkout@v7
     - uses: astral-sh/setup-uv@v10.4.2
-      with:
-        python-version: '3.14'
     - run: uv build
     - run: uv publish
     - run: uv run --locked sphinx-apidoc -feo documentation/module . tests

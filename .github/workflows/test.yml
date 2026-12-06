@@ -10,8 +10,6 @@ jobs:
     steps:
     - uses: actions/checkout@v7
     - uses: astral-sh/setup-uv@v10.4.2
-      with:
-        python-version: '3.14'
     - run: uv run --locked coverage run -m pytest
     - run: uv run --locked coverage report -m
   lint:
