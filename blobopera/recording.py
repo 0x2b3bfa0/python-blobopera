@@ -511,4 +511,5 @@ class Recording(proto.Message):
         score.metadata = music21.metadata.Metadata(
             composer=composer, title=title
         )
+
         return score
