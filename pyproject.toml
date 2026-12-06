@@ -1,6 +1,6 @@
 [project]
 name = "blobopera"
-version = "1.0.3"
+dynamic = ["version"]
 description = "Unofficial toolkit for Google Arts & Culture Blob Opera"
 authors = [{ name = "Helio Machado", email = "0x2b3bfa0@googlemail.com" }]
 maintainers = [{ name = "Helio Machado", email = "0x2b3bfa0@googlemail.com" }]
@@ -39,12 +39,18 @@ dev = [
     "Sphinx>=3.4.3,<4",
 ]
 
-[tool.uv.build-backend]
-module-root = ""
+[tool.uv]
+cache-keys = [{ file = "pyproject.toml" }, { git = { commit = true, tags = true } }]
+
+[tool.hatch.version]
+source = "vcs"
+
+[tool.hatch.build.targets.sdist]
+include = ["blobopera"]
 
 [build-system]
-requires = ["uv_build>=0.13.13,<0.14"]
-build-backend = "uv_build"
+requires = ["hatchling", "hatch-vcs"]
+build-backend = "hatchling.build"
 
 [tool.ruff]
 line-length = 79

@@ -1,4 +1,5 @@
 import datetime
+import importlib.metadata
 import pathlib
 
 import toml
@@ -8,7 +9,7 @@ with open(pathlib.Path(__file__).parents[1] / "pyproject.toml", "r") as file:
 
 copyright = str(datetime.date.today().year)  # noqa: A001
 project = pyproject_toml["project"]["name"]
-version = pyproject_toml["project"]["version"]
+version = importlib.metadata.version(project)
 names = [author["name"] for author in pyproject_toml["project"]["authors"]]
 author = " & ".join([", ".join(names[:-1]), names[-1]])
 master_doc = project

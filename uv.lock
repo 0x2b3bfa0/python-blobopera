@@ -55,7 +55,6 @@ wheels = [
 
 [[package]]
 name = "blobopera"
-version = "1.0.3"
 source = { editable = "." }
 dependencies = [
     { name = "colorama" },
