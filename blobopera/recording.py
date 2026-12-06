@@ -383,13 +383,10 @@ class Part(proto.Message):
         # time of the current note to the absolute start time of the next note.
         for note, next_note in zip(notes, notes[1:]):
             note.quarterLength = next_note.offset - note.offset
-            # Notes sharing a start time get no duration, which MusicXML can't
-            # represent: keep them as grace notes and drop such rests.
-            if note.quarterLength == 0:
-                if isinstance(note, music21.note.Rest):
-                    continue
-                note = note.getGrace()
-            part.append(note)
+            if note.quarterLength:
+                part.append(note)
+            elif not note.isRest:
+                part.append(note.getGrace())
 
         # We can't determine the duration of the last note, as there isn't
         # any further element to subtract the duration from, so we append it
