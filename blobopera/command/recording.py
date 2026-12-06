@@ -132,11 +132,7 @@ def _import(  # Prepend an underscore because import is a reserved keyword.
     score = music21.converter.parse(input)
     parts = soprano_part, alto_part, tenor_part, bass_part
 
-    if isinstance(score, music21.stream.Opus):
-        typer.echo("Error: multiple pieces detected.", err=True)
-        raise typer.Exit(code=1)
-    elif isinstance(score, music21.stream.Part):
-        score = music21.stream.Score([score])
+    assert isinstance(score, music21.stream.Score)
 
     if len(score.parts) == 0:
         typer.echo("Error: no parts detected.", err=True)
