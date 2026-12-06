@@ -2,19 +2,12 @@ name: release
 on:
   release:
     types: [created]
-  workflow_dispatch:
-concurrency:
-  group: pages
-  cancel-in-progress: false
 jobs:
   release:
     permissions:
       contents: read
       pages: write
       id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v7
@@ -26,15 +19,12 @@ jobs:
     - run: poetry install
     - uses: tschm/token-mint-action@v1.0.3
       id: mint
-      if: github.event_name == 'release'
     - run: poetry publish --build -u __token__ -p $PYPI_TOKEN
       env:
         PYPI_TOKEN: ${{ steps.mint.outputs.api-token }}
-      if: github.event_name == 'release'
     - run: poetry run poe document
     - uses: actions/configure-pages@v6
     - uses: actions/upload-pages-artifact@v5
       with:
         path: ./documentation/module/_build/html
     - uses: actions/deploy-pages@v5
-      id: deployment
