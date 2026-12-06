@@ -98,8 +98,7 @@ class Syllable(proto.Message):
             All the phonemes from this syllable, in the same order that would
             be used to utter them.
         """
-        # FIXME: https://github.com/googleapis/proto-plus-python/issues/179
-        return [Phoneme(timed.phoneme) for timed in (self.vowel, *self.suffix)]
+        return [timed.phoneme for timed in (self.vowel, *self.suffix)]
 
 
 class Note(proto.Message):
@@ -292,11 +291,10 @@ class Part(proto.Message):
                     phonemes.pop(0)
 
             # Syllable is only being used for the conversion to timed phonemes.
-            timed = Syllable.from_phonemes([Phoneme.SILENCE] + start).suffix
-
-            # XXX Workaround bug in proto-plus
-            if not start:
-                timed = []
+            timed = (
+                start
+                and Syllable.from_phonemes([Phoneme.SILENCE] + start).suffix
+            )
 
             # If there is a previous note, append the consonants to it. Else,
             # append them to the "start suffix", id est, the part beginning.
@@ -313,10 +311,7 @@ class Part(proto.Message):
                 # a single start vowel optionally followed by all the
                 # immediately subsequent consonants ("amare" -> "am" "ar" "e").
                 syllables = list(split_before(phonemes, Phoneme.is_vowel))
-                for syllable in syllables:
-                    for phoneme in syllable:
-                        if phoneme.is_vowel():
-                            fill = phoneme  # FIXME: optimize performance.
+                fill = syllables[-1][0]  # Last vowel.
             else:
                 syllables = [[fill]]
 
@@ -357,8 +352,7 @@ class Part(proto.Message):
 
         # Prepend the start phonemes to the first note.
         if notes:
-            # FIXME: https://github.com/googleapis/proto-plus-python/issues/179
-            start = [Phoneme(timed.phoneme) for timed in self.start]
+            start = [timed.phoneme for timed in self.start]
             notes[0].phonemes[:0] = start  # Extend from the beginning.
 
         # Migrate consonants from previous rests to the actual notes.
