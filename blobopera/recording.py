@@ -98,8 +98,7 @@ class Syllable(proto.Message):
             All the phonemes from this syllable, in the same order that would
             be used to utter them.
         """
-        # FIXME: https://github.com/googleapis/proto-plus-python/issues/179
-        return [Phoneme(timed.phoneme) for timed in (self.vowel, *self.suffix)]
+        return [timed.phoneme for timed in (self.vowel, *self.suffix)]
 
 
 class Note(proto.Message):
@@ -294,7 +293,7 @@ class Part(proto.Message):
             # Syllable is only being used for the conversion to timed phonemes.
             timed = Syllable.from_phonemes([Phoneme.SILENCE] + start).suffix
 
-            # XXX Workaround bug in proto-plus
+            # A lone silence would be repeated as the suffix; skip it.
             if not start:
                 timed = []
 
@@ -357,8 +356,7 @@ class Part(proto.Message):
 
         # Prepend the start phonemes to the first note.
         if notes:
-            # FIXME: https://github.com/googleapis/proto-plus-python/issues/179
-            start = [Phoneme(timed.phoneme) for timed in self.start]
+            start = [timed.phoneme for timed in self.start]
             notes[0].phonemes[:0] = start  # Extend from the beginning.
 
         # Migrate consonants from previous rests to the actual notes.

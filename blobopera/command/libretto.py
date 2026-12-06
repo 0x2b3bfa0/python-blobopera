@@ -47,6 +47,6 @@ def export(
 
     for fragment in corpus.fragments:
         hyphenated = " ".join(
-            Phoneme(timed.phoneme).name for timed in fragment.phonemes
+            timed.phoneme.name for timed in fragment.phonemes
         ).replace(Phoneme.SILENCE.name, "-")
         print(hyphenated, file=output)
