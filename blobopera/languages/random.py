@@ -7,7 +7,7 @@ carols. It should be avoided, whenever desirable, in favor of actual lyrics.
 import random
 from typing import Callable, List
 
-import music21  # type: ignore
+import music21
 
 from ..phoneme import Phoneme
 from .language import Language
@@ -36,7 +36,10 @@ class RandomLanguage(Language):
         self.part = part
 
     def parse(
-        self, before: List[dict], current: dict, after: List[dict]
+        self,
+        before: List[music21.note.GeneralNote],
+        current: music21.note.GeneralNote,
+        after: List[music21.note.GeneralNote],
     ) -> List[Phoneme]:
         """Generate lyrics for the given event.
 

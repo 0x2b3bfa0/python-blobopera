@@ -8,7 +8,7 @@ import re
 import unicodedata
 from typing import List
 
-import music21  # type: ignore
+import music21
 
 from ..phoneme import Phoneme
 from .language import Language
@@ -36,7 +36,10 @@ class GenericLanguage(Language):
         self.part, self.strict = part, strict
 
     def parse(
-        self, before: List[dict], current: dict, after: List[dict]
+        self,
+        before: List[music21.note.GeneralNote],
+        current: music21.note.GeneralNote,
+        after: List[music21.note.GeneralNote],
     ) -> List[Phoneme]:
         """Parse lyrics from the given event.
 

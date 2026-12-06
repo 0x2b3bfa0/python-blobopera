@@ -1,5 +1,5 @@
-import music21  # type: ignore
-import pytest  # type: ignore
+import music21
+import pytest
 
 from blobopera.languages import GenericLanguage
 from blobopera.phoneme import Phoneme

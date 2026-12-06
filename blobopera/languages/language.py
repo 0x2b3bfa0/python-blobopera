@@ -7,7 +7,7 @@ importer and the different language classes.
 from abc import abstractmethod
 from typing import List, Protocol
 
-import music21  # type: ignore
+import music21
 
 from ..phoneme import Phoneme
 
@@ -21,7 +21,7 @@ class Language(Protocol):
     """
 
     @abstractmethod
-    def __init__(self, part: music21.stream.Part, *, strict: bool):
+    def __init__(self, part: music21.stream.Part, *, strict: bool = False):
         """Initialize the language with the complete part stream.
 
         Note:
@@ -36,7 +36,10 @@ class Language(Protocol):
 
     @abstractmethod
     def parse(
-        self, before: List[dict], current: dict, after: List[dict]
+        self,
+        before: List[music21.note.GeneralNote],
+        current: music21.note.GeneralNote,
+        after: List[music21.note.GeneralNote],
     ) -> List[Phoneme]:
         """Parse lyrics from the given event.
 

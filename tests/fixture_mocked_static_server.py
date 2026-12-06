@@ -2,8 +2,8 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
-import pytest  # type: ignore
-import responses  # type: ignore
+import pytest
+import responses
 
 from .fixture_data_directory import data_directory  # noqa: F401
 

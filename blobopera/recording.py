@@ -1,8 +1,8 @@
 from fractions import Fraction
-from typing import List, Optional, Sequence, Tuple, Type
+from typing import List, Optional, Tuple, Type
 
-import music21  # type: ignore
-import proto  # type: ignore
+import music21
+import proto
 from more_itertools import split_before, windowed_complete
 
 from .languages import GenericLanguage, Language
@@ -141,7 +141,7 @@ class Note(proto.Message):
         self,
         note: music21.note.GeneralNote,
         time: float,
-        phonemes: Sequence[Phoneme],
+        phonemes: List[Phoneme],
         fallback_pitch: Optional[music21.pitch.Pitch] = None,
     ):
         """Create a Blob Opera note from a music21 note or rest.
@@ -204,7 +204,7 @@ class Note(proto.Message):
         # duration is small enough to be considered acceptable, but...
         note.offset = Fraction(self.time).limit_denominator(100)
 
-        note.phonemes = Syllable.to_phonemes(self.syllable)
+        note.phonemes = Syllable.to_phonemes(self.syllable)  # ty: ignore
         return note
 
 
@@ -439,7 +439,7 @@ class Recording(proto.Message):
         theme: Theme = Theme.NORMAL,
         language: Type[Language] = GenericLanguage,
         tempo: float = 1.0,
-        parts: Tuple[int] = (0, 0, 0, 0),
+        parts: Tuple[int, int, int, int] = (0, 0, 0, 0),
         fill: Phoneme = Phoneme.SILENCE,
         location: Location = Location.BLOBPERAHOUSE,
     ):

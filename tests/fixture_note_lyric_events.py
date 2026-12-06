@@ -1,6 +1,6 @@
 import more_itertools
-import music21  # type: ignore
-import pytest  # type: ignore
+import music21
+import pytest
 
 
 def generate_windowed_events(lyrics: list):

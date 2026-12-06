@@ -11,7 +11,7 @@ Note:
     :py:class:`Phoneme` syntax.
 """
 
-import proto  # type: ignore
+import proto
 
 from .phoneme import Phoneme
 

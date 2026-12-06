@@ -55,6 +55,9 @@ line-length = 79
 [tool.ruff.lint]
 extend-select = ["I"]
 
+[tool.ty.analysis]
+replace-imports-with-any = ["proto.fields", "proto.message"]
+
 [tool.coverage.run]
 omit = [".*", "*/site-packages/*"]
 

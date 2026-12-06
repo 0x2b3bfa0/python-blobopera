@@ -10,7 +10,7 @@ from functools import partial
 from random import Random
 from typing import Any, Callable, Iterator
 
-import proto  # type: ignore
+import proto
 from more_itertools import pairwise
 
 
