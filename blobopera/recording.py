@@ -256,7 +256,10 @@ class Part(proto.Message):
 
         # Time the notes in seconds, following the tempo marks of the score.
         score = part.sites.getObjByClass(music21.stream.Score) or part
-        seconds = {e["element"]: e for e in score.flatten().secondsMap}
+        seconds = {
+            e["element"]: (e["offsetSeconds"], e["durationSeconds"])
+            for e in score.flatten().secondsMap
+        }
 
         result = self()
         language: Language = language(part)
@@ -318,10 +321,9 @@ class Part(proto.Message):
             # to the example above, a quarter note would be divided into a
             # quaver triplet with the same pitch, holding each one the
             # corresponding syllable fragment.
+            start, length = seconds[current]
             for index, syllable in enumerate(syllables):
-                timing = seconds[current]
-                duration = timing["durationSeconds"] / len(syllables)
-                time = (timing["offsetSeconds"] + index * duration) / tempo
+                time = (start + length / len(syllables) * index) / tempo
 
                 # Try to determine a fallback pitch for filling the decay time
                 # before rests, so there isn't a low hum.
