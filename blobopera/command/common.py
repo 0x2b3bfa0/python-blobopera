@@ -12,8 +12,6 @@ from google.protobuf.json_format import ParseError
 from google.protobuf.message import DecodeError, EncodeError
 from proto import Message  # type: ignore
 
-from ..jitter import Jitter
-
 
 class ConvertFormat(str, Enum):
     JSON = "JSON"
@@ -154,12 +152,7 @@ def convert(
 
     structure = parse(input, message)
     if format == ConvertFormat.JSON:
-        data: bytes = message.to_json(
-            structure,
-            # Only jitter templates print empty repeated fields, for backwards
-            # compatibility with protobuf 3.14 output.
-            always_print_fields_with_no_presence=message is Jitter,
-        ).encode()
+        data: bytes = message.to_json(structure).encode()
     elif format == ConvertFormat.BINARY:
         data = message.serialize(structure)
     else:
